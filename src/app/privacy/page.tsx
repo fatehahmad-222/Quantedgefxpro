@@ -39,6 +39,7 @@ const sections = [
     body: [
       "The site uses essential storage for security, preferences, and consent choices. With your marketing consent, it may also load the Meta Pixel and send server-side conversion events to Meta. These tools can set cookies and receive event data such as page views, contact actions, checkout intent, and limited attribution parameters.",
       "You can accept, reject, or later change marketing consent using the cookie settings control in the footer. Rejecting marketing cookies does not prevent you from using the site or contacting us.",
+      "The live gold chart and quote on the home page are provided by TradingView as third-party embeds. They load with the page so live market data can be displayed, and TradingView may receive technical information such as your IP address and browser details and may set its own cookies under its privacy policy. These embeds are separate from the marketing cookies described above.",
     ],
   },
   {

@@ -98,26 +98,6 @@ export function Hero() {
             <div className="absolute -inset-5 -z-10 rounded-[1.4rem] bg-[radial-gradient(ellipse_at_center,rgba(0,229,255,0.07),transparent_72%)]" />
             <div className="hero-panel-inner relative">
               <div className="glass hud-corners relative overflow-hidden rounded-xl p-3 sm:p-4">
-                <div className="flex items-start justify-between gap-5 border-b border-cyan/10 px-1.5 pb-4 pt-1">
-                  <div className="flex flex-wrap items-center gap-2.5">
-                    <span className="mono text-[0.74rem] font-medium tracking-[0.16em] text-frost">
-                      {hero.ticker.pair}
-                    </span>
-                    <span className="chip border-gold/20 text-[0.5rem] text-gold/90">
-                      <span className="h-1.5 w-1.5 rounded-full bg-gold shadow-[0_0_10px_rgba(255,216,77,0.8)]" />
-                      {hero.illustrative}
-                    </span>
-                  </div>
-                  <div className="text-right">
-                    <p className="font-display text-[1.75rem] font-semibold leading-none tracking-[-0.04em] text-frost tabular-nums sm:text-[2.1rem]">
-                      {hero.ticker.price}
-                    </p>
-                    <p className="mono mt-2 text-[0.56rem] tracking-[0.08em] text-dim uppercase">
-                      {hero.ticker.status}
-                    </p>
-                  </div>
-                </div>
-
                 <HeroChart />
               </div>
             </div>

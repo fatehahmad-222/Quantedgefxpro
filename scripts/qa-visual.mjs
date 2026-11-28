@@ -200,7 +200,7 @@ async function checkHomeAtWidth(context, width, height, screenshot) {
   };
   attachDiagnostics(page, diagnostics);
 
-  const response = await page.goto(baseUrl, { waitUntil: "networkidle" });
+  const response = await page.goto(baseUrl, { waitUntil: "load" });
   check(response?.status() === 200, `${width}px home returns 200`);
   await page.evaluate(() => document.fonts.ready);
   await settlePage(page);
@@ -452,7 +452,7 @@ async function checkConsentFlow(context) {
   };
   attachDiagnostics(page, diagnostics);
 
-  await page.goto(baseUrl, { waitUntil: "networkidle" });
+  await page.goto(baseUrl, { waitUntil: "load" });
   const bar = page.locator('[aria-label="Cookie preferences"]');
   await bar.waitFor({ state: "visible", timeout: 4000 });
   check(true, "Consent bar appears before a choice");
@@ -491,7 +491,7 @@ async function checkLegalPage(context, route) {
   attachDiagnostics(page, diagnostics);
 
   const response = await page.goto(`${baseUrl}${route}`, {
-    waitUntil: "networkidle",
+    waitUntil: "load",
   });
   check(response?.status() === 200, `${route} returns 200`);
 

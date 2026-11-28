@@ -70,11 +70,11 @@ npm run generate:assets   # Regenerate PNG assets from SVG sources
 
 ## Content and compliance guardrails
 
-- Preserve visible copy in `src/content/content.ts`; `npm run verify:content` compares it to the reference.
+- Preserve visible copy in `src/content/content.ts`; `npm run verify:content` compares it to the reference. The hero chart is the deliberate exception: its copy stays as the no-JS fallback behind the live widget.
 - Keep pricing at Starter `$149` and Pro `$349`.
 - Keep the four performance values as `—` placeholders and retain the sample-layout notice.
 - Do not add invented statistics, testimonials, or profit claims.
-- Keep the `Illustrative` chart label and the risk disclosure.
+- Keep the `Illustrative` label as the hero chart's no-JS fallback and keep the risk disclosure. Live prices, candles, source attribution, and the update timestamp come from the TradingView widgets configured in `src/config/market.ts`; no market-data API key is required.
 - The primary WhatsApp link must remain exactly four times: `https://wa.me/14409909101?text=Hi%2C%20I%27m%20interested%20in%20Quant%20Edge%20FX%20Pro`.
 - The footer WhatsApp link is separate and stays unchanged unless the business confirms otherwise.
 - `src/config/contact.ts` still has `TODO: confirm which number is primary`.
@@ -82,6 +82,7 @@ npm run generate:assets   # Regenerate PNG assets from SVG sources
 
 ## Tracking and privacy
 
+- The hero's TradingView widgets load as core content and are not gated by marketing consent; their disclosure is in the privacy template.
 - Marketing scripts do not load until the visitor chooses **Accept all**.
 - Consent is stored in `localStorage` under `qefp-consent-v1`.
 - The Pixel and CAPI share an `event_id` for deduplication.

@@ -557,6 +557,68 @@ html.lenis body {
   background-size: 38px 38px;
 }
 
+.hero-live-quote {
+  position: relative;
+  min-height: 3.25rem;
+  padding: 0.25rem 0.4rem;
+  border: 1px solid rgba(0, 229, 255, 0.12);
+  border-radius: 0.5rem;
+  background: #080c12;
+}
+
+.hero-live-quote__mount {
+  width: 100%;
+  height: 100%;
+}
+
+.hero-live-quote .tradingview-widget-container,
+.hero-live-quote .tradingview-widget-container__widget,
+.hero-live-chart .tradingview-widget-container,
+.hero-live-chart .tradingview-widget-container__widget {
+  width: 100% !important;
+  height: 100%;
+}
+
+.hero-live-chart__widget {
+  height: 250px;
+}
+
+.hero-live-quote iframe,
+.hero-live-chart iframe {
+  width: 100% !important;
+  max-width: 100%;
+}
+
+.hero-live-chart__placeholder {
+  pointer-events: none;
+}
+
+@media (min-width: 640px) {
+  .hero-live-chart__widget {
+    height: 290px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .hero-live-chart__widget {
+    height: 300px;
+  }
+}
+
+.live-dot {
+  animation: live-dot 2s ease-in-out infinite;
+}
+
+@keyframes live-dot {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.4;
+  }
+}
+
 .hero-market-bg {
   position: absolute;
   inset: 0;
